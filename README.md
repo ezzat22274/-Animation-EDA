@@ -63,3 +63,7 @@ How to Run
 Project Purpose
 
 This project demonstrates practical skills in Exploratory Data Analysis (EDA), data visualization, correlation analysis, and working with real-world datasets.
+
+## Project Visualizations
+!{274E7E6A-DE10-40BC-AE2B-D3795699DE69}.png.jpg
+!{EDF210CA-ED52-451E-A9CB-5E8EDF767C8A}.png.jpg
